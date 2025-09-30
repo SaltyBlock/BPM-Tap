@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BPM Tap</string>
+    <string name="title_home">BPM Tap</string>
+    <string name="title_settings">Settings</string>
+    <string name="bpm_value">BPM = %1$d</string>
+    <string name="settings_description">Customize your BPM Tap experience.</string>
+    <string name="settings_pick_background">Choose background image</string>
+    <string name="settings_pick_background_secondary">Pick a photo to appear behind the BPM Tap button.</string>
+    <string name="settings_clear_background">Remove background</string>
+    <string name="settings_background_preview">Selected background preview</string>
+    <string name="settings_background_updated">Background updated</string>
+    <string name="settings_background_removed">Background removed</string>
+    <string name="settings_blur_toggle">HyperOS 2 advanced blur</string>
+</resources>
